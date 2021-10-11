@@ -1,3 +1,3 @@
 Welcome to the wiki_clone_test wiki!
 
-"ローカルで編集しました。"
+"ローカルで編集しました。2"
