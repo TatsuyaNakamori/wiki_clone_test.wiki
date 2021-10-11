@@ -1,0 +1,1 @@
+copyright Tatsuya Nakamori
